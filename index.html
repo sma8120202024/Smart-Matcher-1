@@ -1,472 +1,148 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- وسوم تهيئة محركات البحث (SEO) للظهور في جوجل -->
-    <title>نظام المطابقة الذكي | Smart Matcher - تطوير م. سمير الكمالي</title>
-    <meta name="description" content="نظام المطابقة الذكي (Smart Matcher): الحل المتكامل لمطابقة ومقارنة البيانات والمستندات بدقة متناهية وسرعة فائقة على نظام ويندوز. تطوير وبرمجة م. سمير الكمالي.">
-    <meta name="keywords" content="نظام المطابقة الذكي, Smart Matcher, برنامج مطابقة البيانات, مقارنة المستندات, تدقيق مالي, سمير الكمالي, برنامج محاسبي, مطابقة الكشوفات, .NET 8">
-    <meta name="author" content="م. سمير الكمالي - Eng. Samir Al-Kamali">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://sma812020.github.io/Smart-Matcher/">
+# ⚡ Native Smart Matcher V9 Ultimate Pro
+### منظومة التسوية والمراجعة المالية الذكية — إصدار الويب وتطبيقات الجوال (PWA)
 
-    <!-- وسوم المشاركة على فيسبوك وواتساب ولينكدإن (Open Graph) -->
-    <meta property="og:title" content="نظام المطابقة الذكي | Smart Matcher">
-    <meta property="og:description" content="الحل المتكامل لمطابقة ومقارنة البيانات والمستندات بدقة متناهية وسرعة فائقة — وفر أكثر من 90% من وقت التدقيق اليدوي.">
-    <meta property="og:url" content="https://sma812020.github.io/Smart-Matcher/">
-    <meta property="og:type" content="website">
+[](https://alkamaly-matcher.vercel.app/)
 
-    <!-- بيانات جوجل المنظمة للبرامج (SoftwareApplication Schema) -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "نظام المطابقة الذكي - Smart Matcher",
-      "operatingSystem": "Windows 10, Windows 11",
-      "applicationCategory": "BusinessApplication",
-      "softwareVersion": "1.0.0",
-      "author": {
-        "@type": "Person",
-        "name": "م. سمير الكمالي"
-      },
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "downloadUrl": "https://github.com/sma812020/Smart-Matcher/raw/main/SmartMatcher_Setup_v1.0.0.exe"
-    }
-    </script>
 
-    <!-- خط القاهرة العربي من Google Fonts وأيقونات FontAwesome -->
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-    <style>
-        :root {
-            --primary: #2563eb;
-            --primary-dark: #1d4ed8;
-            --secondary: #0f172a;
-            --accent: #eb6325;
-            --bg-light: #f8fafc;
-            --text-dark: #1e293b;
-            --text-muted: #64748b;
-            --card-bg: #ffffff;
-        }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Cairo', sans-serif;
-        }
 
-        body {
-            background-color: var(--bg-light);
-            color: var(--text-dark);
-            line-height: 1.7;
-        }
+> **منظومة مالية ومحاسبية متكاملة لمطابقة كشوفات الحسابات والبنوك وشركات الصرافة والوكلاء بسرعة فائقة ودقة رياضية عالية، تعمل مباشرة داخل المتصفح بدون رفع بياناتك لأي خادم خارجي.**
 
-        /* الهيدر والقسم الرئيسي */
-        header {
-            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
-            color: #ffffff;
-            padding: 80px 20px 90px;
-            text-align: center;
-            position: relative;
-            overflow: hidden;
-        }
+[🚀 تشغيل النظام مباشرة](https://alkamaly-matcher.vercel.app/) • [✨ المميزات](#-الإمكانيات-والمميزات-الرئيسية) • [🧠 محرك المطابقة](#-مستويات-محرك-المطابقة-الذكي) • [⌨️ الاختصارات](#-اختصارات-لوحة-المفاتيح) • [📲 التثبيت كتطبيق](#-تثبيت-التطبيق-على-الكمبيوتر-والموبايل-pwa) • [🛡️ الحماية](#-درع-حماية-الملكية-الفكرية) • [👨‍💻 المطور](#-التواصل-والدعم-الفني)
 
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
+---
 
-        .badge-version {
-            display: inline-block;
-            background: rgba(255, 255, 255, 0.12);
-            border: 1px solid rgba(255, 255, 255, 0.25);
-            color: #38bdf8;
-            padding: 6px 18px;
-            border-radius: 50px;
-            font-size: 0.9rem;
-            font-weight: 700;
-            margin-bottom: 20px;
-        }
+## 🌟 نظرة عامة
 
-        header h1 {
-            font-size: 2.8rem;
-            font-weight: 800;
-            margin-bottom: 15px;
-            line-height: 1.3;
-        }
+**Native Smart Matcher V9 Ultimate Pro** هو نظام تسوية ومراجعة مالية احترافي صُمم خصيصاً للمحاسبين، والمدققين الماليين، وشركات الصرافة، والمنشآت التجارية؛ لتحويل ساعات من المطابقة اليدوية المرهقة بين كشفين إلى **ثوانٍ معدودة** مع تقارير تنفيذية شاملة، وتدقيق آلي للفروقات الكبيرة، ومركز تسويات وحوكمة متكامل.
 
-        header h1 span {
-            color: #38bdf8;
-        }
+> 🔒 **خصوصية وأمان البيانات بنسبة 100%:** تتم قراءة ملفات Excel وCSV وتحليلها ومطابقتها وتصديرها **محلياً بالكامل داخل جهاز المستخدم** دون إرسال أي كشف مالي إلى الإنترنت.
 
-        header p.lead {
-            font-size: 1.2rem;
-            color: #cbd5e1;
-            max-width: 780px;
-            margin: 0 auto 35px;
-        }
+---
 
-        /* أزرار التحميل */
-        .cta-buttons {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            flex-wrap: wrap;
-        }
+## ✨ الإمكانيات والمميزات الرئيسية
 
-        .btn-download {
-            background: linear-gradient(135deg, #eb6325 0%, #d9460f 100%);
-            color: #fff;
-            text-decoration: none;
-            padding: 16px 36px;
-            border-radius: 12px;
-            font-size: 1.15rem;
-            font-weight: 700;
-            display: inline-flex;
-            align-items: center;
-            gap: 12px;
-            box-shadow: 0 10px 25px rgba(235, 99, 37, 0.4);
-            transition: transform 0.2s, box-shadow 0.2s;
-        }
+### 1. 🧠 محرك مطابقة ذكي متعدد المستويات
+- **دعم ذكي للغة العربية:** تطبيع تلقائي للألف والهمزات والتاء المربوطة والأرقام الهندية/العربية، وتجاهل الكلمات الإجرائية المتكررة، مع خوارزميات متقدمة لتشابه الأسماء والبيانات.
+- **مطابقة المجموعات (N:1 و N:M):** اكتشاف ذكي لمجموعات القيود المجزأة التي يقابلها قيد إجمالي واحد لدى الطرف المقابل.
+- **العمولات والرسوم المدمجة:** استخلاص العمولات والرسوم المذكورة في البيان أو السماح بفروق الرسوم المدمجة تلقائياً.
+- **كشف القيود وعكسها (`L0R`):** رصد أزواج القيد وعكسه داخل نفس الكشف واستبعادها من الفروقات لأن أثرها المالي صفر.
+- **كشف التكرار والتحقق من المجاميع:** رصد القيود المكررة المحتملة ومطابقة إجمالي المدين والدائن المقروء مع صف الإجمالي في الكشف الأصلي.
+- **قوالب مطابقة جاهزة (4 قوالب):**
+  - 🎯 **متوازن** — الإعداد الافتراضي للأعمال اليومية
+  - 🔒 **تدقيق صارم** — بدون فروقات أو تجميع تقريبي
+  - 💱 **صرافة وعمولات** — مرونة أعلى لفروق العمولات والتواريخ
+  - 🔖 **مرجع فقط** — تركيز عالٍ على الأرقام المرجعية المشتركة
+- **دعم العملات المتعددة وسعر الصرف (FX):** دعم `YER` و`SAR` و`USD` و`AED` و`EUR` مع خيار تحويل مبالغ الكشف الثاني آلياً بسعر صرف مخصص قبل المطابقة.
 
-        .btn-download:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 15px 30px rgba(235, 99, 37, 0.55);
-        }
+### 2. 📊 لوحة معلومات تنفيذية وتحليلات فورية
+- **6 بطاقات مؤشرات أداء تفاعلية (KPIs):** نسبة المطابقة، عدد مجموعات المطابقة، القيود غير المتطابقة، المطابقات التي تحتاج مراجعة، المطابقات بفروق، وصافي الفارق الكلي — مع إمكانية النقر على أي بطاقة للانتقال مباشرة للتفاصيل.
+- **مخططات بصرية فورية:** مخطط دائري لنسبة المطابقة، توزيع مستويات المطابقة، ومخطط **أعمار القيود المعلقة** (`0–3 أيام`، `4–7 أيام`، `8–30 يوماً`، `+30 يوماً`).
+- **التحقق الرياضي للتسوية:** تفصيل فوري لصافي الطرفين، وفروق العمولات، وأثر غير المتطابق، وإثبات التوازن الرياضي (`✅ متطابق`).
 
-        .btn-github {
-            background: rgba(255, 255, 255, 0.1);
-            color: #fff;
-            text-decoration: none;
-            padding: 16px 28px;
-            border-radius: 12px;
-            font-size: 1.05rem;
-            font-weight: 600;
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            transition: background 0.2s;
-        }
+### 3. 🔗 محطة الربط اليدوي والمقارنة المزدوجة (Split Workbench)
+- **عرضان مرنان:** عرض موحّد شامل أو **مقارنة مزدوجة جنباً إلى جنب** (الطرف الأول ⇄ الطرف الثاني) مع تمييز تلقائي لأقرب مرشح مقابل عند النقر على أي قيد.
+- **الربط الفوري بالاقتراح الذكي:** اعتماد الاقتراحات الذكية بنقرة واحدة، مع حاسبة فرق فورية أثناء تحديد القيود للربط اليدوي.
+- **التراجع والإعادة (`Undo / Redo`):** سجل تراجع وإعادة فوري (`Ctrl+Z` / `Ctrl+Y`) لأي ربط أو فك مطابقة يدوي، مع إمكانية فك ارتباط أي مجموعة متطابقة وإعادتها لغير المتطابق مع توثيق السبب.
 
-        .btn-github:hover {
-            background: rgba(255, 255, 255, 0.2);
-        }
+### 4. 📉 التدقيق الآلي ومركز التسويات والحوكمة
+- **تقرير الفروقات الكبيرة والمفقود:** رصد تلقائي للمجموعات التي تجاوز فرقها الحد المالي المحدد، والقيود التي لا يوجد لها مقابل مرشح موثوق.
+- **مركز التسويات والمراجعة:** تحويل الفروقات والمعلقات إلى عناصر عمل موثقة بحالات (`بانتظار القرار`، `معتمد`، `مرفوض / يحتاج معالجة`، `معلّق`) مع **الاعتماد الجماعي**، وإقفال/إعادة فتح ملف التسوية، وسجل تاريخي كامل للقرارات قابل للتصدير بصيغة CSV.
+- **مسودة قيد التسوية المقترح:** توليد ومعاينة ونسخ مسودة قيد تسوية محاسبي (مدين/دائن) من جميع مقترحات التسوية المسجلة.
+- **معالج الحساب الوسيط (`Ctrl+I`):** فحص داخلي لتصفية الحركات المدينة مع الدائنة داخل كشف واحد واستخراج المعلقات وتصديرها بصيغة CSV.
 
-        .meta-info {
-            margin-top: 25px;
-            font-size: 0.9rem;
-            color: #94a3b8;
-        }
+### 5. 📥 استيراد مرن وتصدير شامل وحفظ الجلسات
+- **استيراد Excel وCSV:** سحب وإفلات ملف واحد أو ملفين معاً (`.xlsx`, `.xlsm`, `.xls`, `.csv`, `.tsv`, `.txt`) مع اختيار الورقة، واكتشاف تلقائي لصف العناوين، ونافذة **تعيين الأعمدة يدوياً** عند الحاجة.
+- **تصدير ملف Excel متكامل (`.xlsx`) من 6 أوراق:** `الملخص`، `غير المتطابقة`، `المتطابقة`، `الفروقات والمفقود`، `قرارات المراجعة`، و`سجل التدقيق`.
+- **خيارات تصدير إضافية:** تقرير HTML مستقل قابل للطباعة، تصدير CSV لأي جدول، نسخ الجدول للحافظة، ونسخ **ملخص جاهز للمشاركة عبر واتساب**.
+- **حفظ واسترجاع الجلسات (`.json`):** حفظ جلسة العمل بالكامل (الملفين + الإعدادات + قرارات المراجعة) واستكمالها لاحقاً في أي وقت.
 
-        .meta-info span {
-            margin: 0 10px;
-        }
+### 6. 📱 واجهة عصرية فائقة التجاوب وتمريرات أفقية ذكية
+- **توافق كامل مع الكمبيوتر والتابلت والموبايل:** تخطيط مرن متكيف مع جميع المقاسات، مع نوافذ سفلية انسيابية (Bottom Sheets) على الهواتف، ودعم مناطق الأمان (`Safe Area`) للشاشات الحديثة.
+- **تمريرات أفقية ذكية ومريحة:**
+  - شريط تنقل أفقي سريع بين الصفحات التسع مع عدادات حيّة متزامنة.
+  - كاروسيل أفقي سلس لبطاقات المؤشرات وشريط الإجراءات على الجوال.
+  - شريط تمرير أفقي تفاعلي لكل جدول واسع يدعم أزرار اليمين/اليسار، والسحب المباشر بالماوس (Click & Drag)، والتمرير عبر `Shift + عجلة الماوس`.
+- **لمسات بصرية وتجربة مستخدم راقية:**
+  - الوضع الفاتح والداكن (`Ctrl+T`) + **4 سمات ألوان تنفيذية** (أزرق ملكي، زمردي مالي، بنفسجي فاخر، ذهبي تنفيذي) متاحة على الكمبيوتر والموبايل.
+  - **وضع التركيز (Focus Mode):** لإخفاء القائمة الجانبية وتوسيع الجداول العريضة بنقرة واحدة.
+  - **لوحة الأوامر السريعة (`Ctrl+K`):** بحث فوري والوصول لأي صفحة أو إجراء من مكان واحد.
+  - مؤثرات صوتية ذكية قابلة للكتم واحتفال بصري عند تحقيق **مطابقة تامة 100%**.
 
-        /* قسم المميزات */
-        .section {
-            padding: 70px 0;
-        }
+---
 
-        .section-title {
-            text-align: center;
-            margin-bottom: 50px;
-        }
+## 🧠 مستويات محرك المطابقة الذكي
 
-        .section-title h2 {
-            font-size: 2rem;
-            color: var(--secondary);
-            font-weight: 800;
-            margin-bottom: 10px;
-        }
+| المستوى | الوصف | درجة الثقة | ملاحظات |
+| :--- | :--- | :---: | :--- |
+| **`L1`** | مبلغ مطابق + مرجع تام (أو مرجع عالمي يتجاوز التاريخ) | 🟢 عالية | أقوى مستوى تطابق تلقائي |
+| **`L2`** | مبلغ مطابق + مرجع متقارب أو مذكور داخل البيان | 🟢 عالية | يلتقط الفوارق البسيطة في صيغة المرجع |
+| **`L3`** | مبلغ مطابق + تشابه قوي في البيان أو اسم الطرف | 🟡 متوسطة | مدعوم بتطبيع عربي ذكي ومقارنة أسماء |
+| **`L4`** | مبلغ مطابق + تاريخ متقارب ضمن النافذة الزمنية | 🔴 منخفضة | يُعلَّم تلقائياً للمراجعة السريعة |
+| **`L5`** | مبلغ ضمن السماحية + مرجع أو بيان متشابه | 🔴 منخفضة | مخصص لفروق التقريب والعملات الصغيرة |
+| **`L6` / `L6R`** | تجميع المجموعات (`N:1`) أو تجميع بالرقم المشترك | 🟡 متوسطة | يطابق عدة دفعات مقابل قيد إجمالي واحد |
+| **`L6F`** | مبلغ مقارب مع رسوم أو عمولات مدمجة | 🔴 منخفضة | يبرز قيمة الفرق كرسوم للمراجعة |
+| **`MANUAL`** | ربط يدوي موثق أو اعتماد اقتراح ذكي | 🟢 عالية | يدعم التراجع والإعادة وتوثيق السبب |
 
-        .section-title p {
-            color: var(--text-muted);
-            font-size: 1.1rem;
-        }
+---
 
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 25px;
-        }
+## ⌨️ اختصارات لوحة المفاتيح
 
-        .feature-card {
-            background: var(--card-bg);
-            padding: 30px 25px;
-            border-radius: 16px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-            border: 1px solid #e2e8f0;
-            transition: transform 0.25s, box-shadow 0.25s;
-        }
+| الاختصار | الوظيفة |
+| :---: | :--- |
+| **`F5`** | بدء عملية المطابقة الفورية |
+| **`Ctrl + K`** | فتح لوحة الأوامر والبحث السريع |
+| **`Ctrl + Z` / `Ctrl + Y`** | التراجع والإعادة في الربط والفك اليدوي |
+| **`Ctrl + S`** | تصدير تقرير Excel الكامل (`.xlsx`) |
+| **`Ctrl + T`** | تبديل الوضع الداكن / الفاتح |
+| **`Ctrl + I`** | فتح معالج مطابقة الحساب الوسيط |
+| **`Ctrl + 1` … `Ctrl + 9`** | التنقل السريع بين الصفحات التسع للنظام |
+| **`Shift + عجلة الماوس`** | تمرير أفقي سلس داخل أي جدول عريض |
 
-        .feature-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 12px 25px rgba(37, 99, 235, 0.1);
-            border-color: #bfdbfe;
-        }
+---
 
-        .feature-icon {
-            width: 55px;
-            height: 55px;
-            background: #eff6ff;
-            color: var(--primary);
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.5rem;
-            margin-bottom: 20px;
-        }
+## 📲 تثبيت التطبيق على الكمبيوتر والموبايل (PWA)
 
-        .feature-card h3 {
-            font-size: 1.25rem;
-            margin-bottom: 12px;
-            color: var(--secondary);
-        }
+النظام مبني بتقنية **تطبيقات الويب التقدمية (PWA)** ويعمل كتطبيق مستقل بأيقونة خاصة وإمكانية العمل بدون إنترنت:
 
-        .feature-card p {
-            color: var(--text-muted);
-            font-size: 0.98rem;
-        }
+1. افتح الرابط الرسمي للنظام: **[https://alkamaly-matcher.vercel.app/](https://alkamaly-matcher.vercel.app/)**
+2. اضغط على زر **«📲 تثبيت التطبيق»** من الشريط العلوي أو القائمة الجانبية:
+   - **على الكمبيوتر (Chrome / Edge):** يُثبَّت كتطبيق مستقل مع اختصار على سطح المكتب وقائمة ابدأ (مع إمكانية تنزيل ملف اختصار مباشر `.url` / `.webloc` / `.desktop`).
+   - **على أندرويد (Chrome / Edge):** تثبيت فوري بضغطة زر وإضافة أيقونة على الشاشة الرئيسية.
+   - **على آيفون وآيباد (Safari):** اضغط زر المشاركة **⬆** ثم اختر **«إضافة إلى الشاشة الرئيسية»**.
 
-        /* قسم متطلبات التشغيل */
-        .specs-box {
-            background: var(--card-bg);
-            border-radius: 16px;
-            padding: 35px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-            border: 1px solid #e2e8f0;
-            max-width: 800px;
-            margin: 0 auto;
-        }
+---
 
-        .specs-table {
-            width: 100%;
-            border-collapse: collapse;
-        }
+## 🛡️ درع حماية الملكية الفكرية
 
-        .specs-table tr {
-            border-bottom: 1px solid #f1f5f9;
-        }
+يحتوي النظام على **درع حماية رادع متعدد الطبقات (V2)** لحماية الملكية الفكرية والواجهة عند النشر:
 
-        .specs-table tr:last-child {
-            border-bottom: none;
-        }
+- **قفل النطاق الرسمي (`allowedHosts`):** لتفعيل قفل النطاق بحيث لا تعمل أي نسخة منسوخة على موقع آخر، أضف نطاقك داخل إعداد `PROTECTION` في أعلى ملف `index.html`:
+  ```js
+  allowedHosts: ['alkamaly-matcher.vercel.app'],
+  ```
+- **منع التضمين (`iframe`):** حظر عرض النظام داخل صفحات مواقع أخرى.
+- **حظر القائمة اليمنى واختصارات الفحص:** تعطيل قائمة المتصفح الأصلية في كامل النظام وداخل **التقرير التفصيلي** مع توفير قائمة نسخ آمنة مخصصة لخلايا وصفوف الجداول فقط، وحظر `F12` و`Ctrl+U` و`Ctrl+Shift+I/J/C/K/E/S`.
+- **كشف أدوات المطوّر وحماية التوقيع:** تفعيل غطاء تعتيم فوري عند رصد أدوات المطوّر، وعلامة مائية عند محاولة طمس حقوق الملكية الفكرية.
 
-        .specs-table th, .specs-table td {
-            padding: 14px 10px;
-            text-align: right;
-        }
+> **تنويه تقني:** إجراءات الحماية في المتصفح رادعة للنسخ والعبث العابر، أما الحماية المطلقة لأي شيفرة مصدرية على الويب فتتطلب نقل المنطق الحساس إلى خادم خلفي (Backend) أو تطبيق تشفير وبناء (Obfuscation) قبل النشر.
 
-        .specs-table th {
-            color: var(--secondary);
-            width: 40%;
-            font-weight: 700;
-        }
+---
 
-        .specs-table td {
-            color: var(--text-muted);
-        }
+## 👨‍💻 التواصل والدعم الفني
 
-        /* قسم المطور والتواصل */
-        .contact-section {
-            background: var(--secondary);
-            color: #fff;
-            padding: 60px 20px;
-            text-align: center;
-            margin-top: 40px;
-        }
+**تطوير وهندسة:** **م. سمير مدهش علي محمد الكمالي**
+**🏢 شركة الكمالي للبرمجيات المتقدمة** — *تصميم وتطوير الأنظمة المالية والمحاسبية وأنظمة شركات الصرافة*
 
-        .contact-card {
-            max-width: 700px;
-            margin: 0 auto;
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid rgba(255, 255, 255, 0.12);
-            padding: 35px 25px;
-            border-radius: 16px;
-        }
+| الوسيلة | بيانات التواصل |
+| :--- | :--- |
+| 🌐 **الموقع الرسمي للنظام** | [https://alkamaly-matcher.vercel.app/](https://alkamaly-matcher.vercel.app/) |
+| 💬 **واتساب / جوال (رئيسي)** | [+967 776 441 718](https://www.google.com/search?q=https%3A%2F%2Fwa.me%2F967776441718) |
+| 💬 **واتساب / جوال (إضافي)** | [+967 778 408 457](https://www.google.com/search?q=https%3A%2F%2Fwa.me%2F967778408457) |
+| ✉️ **البريد الإلكتروني** | [`sma812020@gmail.com`](mailto:sma812020@gmail.com) |
+| 💻 **حساب GitHub** | [`github.com/sma812020`](https://github.com/sma812020) |
 
-        .contact-card h2 {
-            font-size: 1.8rem;
-            margin-bottom: 10px;
-            color: #38bdf8;
-        }
+---
 
-        .contact-links {
-            display: flex;
-            justify-content: center;
-            gap: 20px;
-            flex-wrap: wrap;
-            margin-top: 25px;
-        }
-
-        .contact-item {
-            background: rgba(255, 255, 255, 0.1);
-            color: #fff;
-            text-decoration: none;
-            padding: 12px 24px;
-            border-radius: 10px;
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            font-weight: 600;
-            transition: background 0.2s;
-        }
-
-        .contact-item:hover {
-            background: var(--primary);
-        }
-
-        footer {
-            background: #090e1a;
-            color: #64748b;
-            text-align: center;
-            padding: 20px;
-            font-size: 0.9rem;
-        }
-
-        @media (max-width: 600px) {
-            header h1 { font-size: 2rem; }
-            header p.lead { font-size: 1.05rem; }
-            .btn-download, .btn-github { width: 100%; justify-content: center; }
-        }
-    </style>
-</head>
-<body>
-
-    <!-- القسم الترحيبي الرئيسي -->
-    <header>
-        <div class="container">
-            <div class="badge-version">
-                <i class="fa-solid fa-bolt"></i> الإصدار الرسمي v1.0.0 — مبني على .NET 8
-            </div>
-            <h1>نظام المطابقة الذكي<br><span>Smart Matcher</span></h1>
-            <p class="lead">
-                الحل المتكامل لمطابقة ومقارنة البيانات والمستندات بدقة متناهية وسرعة فائقة. يعتمد النظام على خوارزميات مطابقة متقدمة لاكتشاف الفروقات، توحيد السجلات، وأتمتة عمليات المراجعة المعقدة بضغطة زر؛ مما يقضي على الأخطاء البشرية ويوفر أكثر من <strong>90%</strong> من وقت التدقيق اليدوي.
-            </p>
-            
-            <div class="cta-buttons">
-                <a href="https://github.com/sma812020/Smart-Matcher/raw/main/SmartMatcher_Setup_v1.0.0.exe" class="btn-download">
-                    <i class="fa-solid fa-download"></i> تحميل البرنامج لنظام Windows (مباشر)
-                </a>
-                <a href="https://github.com/sma812020/Smart-Matcher" target="_blank" class="btn-github">
-                    <i class="fa-brands fa-github"></i> صفحة المشروع على GitHub
-                </a>
-            </div>
-
-            <div class="meta-info">
-                <span><i class="fa-brands fa-windows"></i> يدعم Windows 10 / 11</span> |
-                <span><i class="fa-solid fa-shield-halved"></i> آمن وخالٍ من الأخطاء</span> |
-                <span><i class="fa-solid fa-box-archive"></i> الحجم: 2.62 MB</span>
-            </div>
-        </div>
-    </header>
-
-    <!-- قسم المميزات -->
-    <section class="section">
-        <div class="container">
-            <div class="section-title">
-                <h2>✨ أبرز مميزات النظام</h2>
-                <p>صُمم خصيصاً لتبسيط عمليات التدقيق والمطابقة بمرونة وكفاءة عالية</p>
-            </div>
-
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fa-solid fa-gauge-high"></i></div>
-                    <h3>محرك مطابقة فائق السرعة</h3>
-                    <p>معالجة ومقارنة آلاف السجلات والمستندات في ثوانٍ معدودة بفضل بنية .NET 8 الحديثة عالية الأداء.</p>
-                </div>
-
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
-                    <h3>كشف ذكي للفروقات</h3>
-                    <p>تحديد التطابقات الكلية والجزئية بدقة متناهية، واكتشاف السجلات المفقودة أو المكررة تلقائياً.</p>
-                </div>
-
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fa-solid fa-display"></i></div>
-                    <h3>واجهة عصرية متكيفة</h3>
-                    <p>تصميم مريح وذكي يتكيف تلقائياً مع كافة أحجام ودقات الشاشات لضمان تجربة استخدام سلسة.</p>
-                </div>
-
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fa-solid fa-file-export"></i></div>
-                    <h3>تقارير دقيقة وفورية</h3>
-                    <p>استخراج نتائج المطابقة والفروقات بصيغ واضحة ومنظمة جاهزة للاعتماد والأرشفة المباشرة.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- قسم المواصفات ومتطلبات التشغيل -->
-    <section class="section" style="padding-top: 0;">
-        <div class="container">
-            <div class="section-title">
-                <h2>💻 معلومات ومتطلبات التشغيل</h2>
-            </div>
-            <div class="specs-box">
-                <table class="specs-table">
-                    <tr>
-                        <th>اسم البرنامج</th>
-                        <td>نظام المطابقة الذكي (Smart Matcher)</td>
-                    </tr>
-                    <tr>
-                        <th>رقم الإصدار</th>
-                        <td>1.0.0 (الإصدار المستقر)</td>
-                    </tr>
-                    <tr>
-                        <th>نظام التشغيل المدعوم</th>
-                        <td>Windows 10 / Windows 11 (معمارية 64-bit و 32-bit)</td>
-                    </tr>
-                    <tr>
-                        <th>بيئة التشغيل</th>
-                        <td>Microsoft .NET 8.0 Desktop Runtime</td>
-                    </tr>
-                    <tr>
-                        <th>المطور والناشر</th>
-                        <td>م. سمير الكمالي (Eng. Samir Al-Kamali)</td>
-                    </tr>
-                </table>
-            </div>
-        </div>
-    </section>
-
-    <!-- قسم معلومات المطور والتواصل -->
-    <section class="contact-section">
-        <div class="container">
-            <div class="contact-card">
-                <h2>👨‍💻 تطوير وبرمجة: م. سمير الكمالي</h2>
-                <p>للاستفسارات، الدعم الفني، أو طلب نسخ مخصصة للشركات والمؤسسات، يسعدنا تواصلكم عبر القنوات التالية:</p>
-                
-                <div class="contact-links">
-                    <a href="tel:776441718" class="contact-item">
-                        <i class="fa-solid fa-phone"></i> 776441718
-                    </a>
-                    <a href="https://wa.me/967776441718" target="_blank" class="contact-item" style="background: #16a34a;">
-                        <i class="fa-brands fa-whatsapp"></i> تواصل عبر واتساب
-                    </a>
-                    <a href="mailto:samirakamaly8@gmail.com" class="contact-item">
-                        <i class="fa-solid fa-envelope"></i> samirakamaly8@gmail.com
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- الفوتر -->
-    <footer>
-        <p>© 2026 جميع الحقوق محفوظة — نظام المطابقة الذكي (Smart Matcher) | تطوير م. سمير الكمالي.</p>
-    </footer>
-
-</body>
-</html>
+*© جميع الحقوق محفوظة لشركة الكمالي للبرمجيات المتقدمة — م. سمير الكمالي. يُمنع نسخ الكود أو إعادة نشره أو بيعه دون ترخيص خطي مسبق.*
